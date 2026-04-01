@@ -1,0 +1,12 @@
+[project]
+name = "b12-actions"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "requests>=2.33.1",
+]
+authors = [
+    {name = "Austin Wopara", email = "austinwopara@gmail.com"}
+]
