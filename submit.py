@@ -25,6 +25,7 @@ RESUME_LINK = os.environ.get('RESUME_LINK', '')
 payload = {
     'action_run_link': ACTION_RUN_LINK,
     'email': EMAIL,
+    'name': NAME,
     'repository_link': REPOSITORY_LINK,
     'resume_link': RESUME_LINK,
     'timestamp': timestamp
